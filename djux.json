@@ -1,0 +1,24 @@
+{
+  "name": "comments",
+  "version": "0.1.0",
+  "description": "Reusable comments for arbitrary content objects.",
+  "installed_apps": [
+    "comments"
+  ],
+  "url_prefix": "api/comments/",
+  "requires_apps": [
+    "auth"
+  ],
+  "dependencies": [
+    "djangorestframework>=3.15"
+  ],
+  "migrations": true,
+  "tags": [
+    "comments",
+    "generic",
+    "moderation",
+    "api"
+  ],
+  "author": "djuxhq",
+  "notes": "Endpoints: /api/comments/."
+}
